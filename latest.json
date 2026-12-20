@@ -9,8 +9,8 @@
     }
   },
   "android": {
-    "version": "0.32.5",
-    "versionCode": 3205,
-    "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.5/TierZero_0.32.5.apk"
+    "version": "0.32.6",
+    "versionCode": 3206,
+    "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.6/TierZero_0.32.6.apk"
   }
 }
