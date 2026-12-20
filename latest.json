@@ -1,15 +1,14 @@
 {
-  "version": "0.32.4",
-  "notes": "Check for updates button in Settings and the phone menu; checks every hour and when you return to the app. Phone watch: one button to take over the watch.",
-  "pub_date": "2026-12-20T13:40:42Z",
+  "version": "0.33.0",
+  "notes": "Crew list: personal crew number (#4821), the Chief Officer adds people by it, sets roles and switches access on and off. New role AB/OS. One IMO = one vessel. Phone: Take over / Hand over the watch.",
+  "pub_date": "2026-12-20T19:57:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3VyeW5QL056RnlUUnI2dDlrcHgzaGdzQytFNU5rVVBvbENIUVIwUTNMM25VUlhwN0FsOVhjdTNKbS9GOE9iTnhCQXFOMkYwbVIybHRqS21PSHhMT29aQVhRK2lTS1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc0MDQyCWZpbGU6VGllclplcm9fMC4zMi40X3g2NC1zZXR1cC5leGUKYW5iTTRTUTJxaWlUemw1NlNpZjFXR2FSWXczaE1YWmx2ZmRMMk5hQzJ6SjJUY01BM0lOTlF6MkxCYzVNc1dYUlAvdUxYTlNYQ2I4RGdsdHhmUVU5Q3c9PQo=",
-      "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.4/TierZero_0.32.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3VyeW5QL056RjdEYXNnZTZtVGM1R0pFSXBEN2lKTHY0VTFxWFJzY0F2alZRNzdVeVM1aDhqKzUzb2VidXRJQVM3WUxuUEtiaWVUM2FDOTBPYkwzNHhuV0pzZVkwSVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2NjU5CWZpbGU6VGllclplcm9fMC4zMy4wX3g2NC1zZXR1cC5leGUKUDkwcEo2VmJKWXg5TkkyR3c1LzRTRHZzc3Y0bTBqcmhpdmVYcExQQ3p4OFEzTEoxZDBSN1dHbjB3MUx2KzZWNTc0VDdVU3lVVjNBbVplb3ZGQUZJQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.33.0/TierZero_0.33.0_x64-setup.exe"
     }
   },
   "android": {
-    "version": "0.33.0",
     "versionCode": 3300,
     "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.33.0/TierZero_0.33.0.apk"
   }
