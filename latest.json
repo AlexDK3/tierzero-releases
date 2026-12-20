@@ -1,15 +1,15 @@
 {
-  "version": "0.33.0",
-  "notes": "Crew list: personal crew number (#4821), the Chief Officer adds people by it, sets roles and switches access on and off. New role AB/OS. One IMO = one vessel. Phone: Take over / Hand over the watch.",
-  "pub_date": "2026-12-20T19:57:39Z",
+  "version": "0.33.1",
+  "notes": "Windows: full screen is now the maximised window without its title bar (the mouse pointer no longer freezes); the taskbar stays.",
+  "pub_date": "2026-12-20T20:16:45Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3VyeW5QL056RjdEYXNnZTZtVGM1R0pFSXBEN2lKTHY0VTFxWFJzY0F2alZRNzdVeVM1aDhqKzUzb2VidXRJQVM3WUxuUEtiaWVUM2FDOTBPYkwzNHhuV0pzZVkwSVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2NjU5CWZpbGU6VGllclplcm9fMC4zMy4wX3g2NC1zZXR1cC5leGUKUDkwcEo2VmJKWXg5TkkyR3c1LzRTRHZzc3Y0bTBqcmhpdmVYcExQQ3p4OFEzTEoxZDBSN1dHbjB3MUx2KzZWNTc0VDdVU3lVVjNBbVplb3ZGQUZJQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.33.0/TierZero_0.33.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3VyeW5QL056RjNyNXVxSVNkNzB1OEN1emxPbzZ4ZitHLzhlc2dRU2ZlOUZraXFpT240NFB2Q2pORXlJVUJzVjVCa3h0TjFFdGVPN2VlaTBEM1FwTEdYaHNVa21yY2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk3ODA1CWZpbGU6VGllclplcm9fMC4zMy4xX3g2NC1zZXR1cC5leGUKYWdsQWNjSFpnSnUwVGQzMjdUc2Y3QjYvTEdFSE1XRzN5aTNBY1RVM2wyRmIvNkswOFJONjNtdTJPTkIyQlZ5bHUyRVdFQThpQlRIQ3dEbTcwUjZXQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.33.1/TierZero_0.33.1_x64-setup.exe"
     }
   },
   "android": {
-    "versionCode": 3300,
-    "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.33.0/TierZero_0.33.0.apk"
+    "versionCode": 3301,
+    "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.33.1/TierZero_0.33.1.apk"
   }
 }
