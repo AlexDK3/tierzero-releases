@@ -1,15 +1,15 @@
 {
-  "version": "0.32.2",
-  "notes": "Sign in with Google; sign-up confirmed by e-mail link; faster, more reliable sign-in.",
-  "pub_date": "2026-12-20T13:06:55Z",
+  "version": "0.32.3",
+  "notes": "Phone watch: a bay is crossed out only when all its moves are done (deck and hold). Everyone sees who has the watch.",
+  "pub_date": "2026-12-20T13:33:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3VyeW5QL056RnhNTnVqT0VleE50MjNFVGtsVnFYNFY3MGhCTzFSWDFTYU5laW54Y3hTNkNadnZNU1ladnB4T2YvOFRpZzZOTzVDN3VyWk00cUVqY3E1Z1Y0UnlMN1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzcyMDE1CWZpbGU6VGllclplcm9fMC4zMi4yX3g2NC1zZXR1cC5leGUKVDF0ZUx6TGVSSFgrRjA3OTdnVDJtb0tmdVptNlNMS0V5WnNWTkVJd1pmYzNkMlljZ0pjQ3BNU2lsd01hclJFUHdPbThXZFJNaGQwSFJaZ3dCNEIrQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.2/TierZero_0.32.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3VyeW5QL056RjRLQnNmcTMrYWRDUXFxMVJmRkNjdE40a204SEcwZ0E0ZHNBaWI1YlhEYmhtRDBJU0FpMys5R1lGMXhaN0ZjcGU2RDN5VnBDeHhWZUZ4dGU4MDVDOXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzczNjEwCWZpbGU6VGllclplcm9fMC4zMi4zX3g2NC1zZXR1cC5leGUKZk5ySVYxQTltRGFoR2wyaGoreFZmeU1KV2dNbXNsV3ZIdlh2dXhOVGR2MXBORVgvd3FXLzdnUXloUllzVkl1MXNpSzdMTmdMejVYSmxyL2lNOFlrQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.3/TierZero_0.32.3_x64-setup.exe"
     }
   },
   "android": {
-    "versionCode": 3202,
-    "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.2/TierZero_0.32.2.apk"
+    "versionCode": 3203,
+    "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.3/TierZero_0.32.3.apk"
   }
 }
