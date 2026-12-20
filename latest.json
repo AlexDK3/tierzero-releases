@@ -1,0 +1,15 @@
+{
+  "version": "0.32.1",
+  "notes": "In-app updates.",
+  "pub_date": "2026-12-20T12:38:44Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3VyeW5QL056Ri9Db3VNR2wzN2k3UXRwczE5QWFUak5GbkFHd0Q4VWhBL3pZVHFjRGpKRDBkVTQvYlBDblBXQXd1bHRncVlqZEh2akxUSGpDT2krSXFJTmxpNjlHUFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzcwMzI0CWZpbGU6VGllclplcm9fMC4zMi4xX3g2NC1zZXR1cC5leGUKNUZDVXd4eHRYZkFIMmlQdE9XeUt6bVNhK1IrLzJjUloxOVZLQUhELzMxQjl1WkhYMG1jTm0wSEpWMnZSZnFTbllDMkpzSFJTOWhQaWpuNzBlQlAxRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.1/TierZero_0.32.1_x64-setup.exe"
+    }
+  },
+  "android": {
+    "versionCode": 3201,
+    "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.1/TierZero_0.32.1.apk"
+  }
+}
