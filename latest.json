@@ -1,15 +1,15 @@
 {
-  "version": "0.32.3",
-  "notes": "Phone watch: a bay is crossed out only when all its moves are done (deck and hold). Everyone sees who has the watch.",
-  "pub_date": "2026-12-20T13:33:30Z",
+  "version": "0.32.4",
+  "notes": "Check for updates button in Settings and the phone menu; checks every hour and when you return to the app. Phone watch: one button to take over the watch.",
+  "pub_date": "2026-12-20T13:40:42Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3VyeW5QL056RjRLQnNmcTMrYWRDUXFxMVJmRkNjdE40a204SEcwZ0E0ZHNBaWI1YlhEYmhtRDBJU0FpMys5R1lGMXhaN0ZjcGU2RDN5VnBDeHhWZUZ4dGU4MDVDOXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzczNjEwCWZpbGU6VGllclplcm9fMC4zMi4zX3g2NC1zZXR1cC5leGUKZk5ySVYxQTltRGFoR2wyaGoreFZmeU1KV2dNbXNsV3ZIdlh2dXhOVGR2MXBORVgvd3FXLzdnUXloUllzVkl1MXNpSzdMTmdMejVYSmxyL2lNOFlrQ0E9PQo=",
-      "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.3/TierZero_0.32.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3VyeW5QL056RnlUUnI2dDlrcHgzaGdzQytFNU5rVVBvbENIUVIwUTNMM25VUlhwN0FsOVhjdTNKbS9GOE9iTnhCQXFOMkYwbVIybHRqS21PSHhMT29aQVhRK2lTS1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc0MDQyCWZpbGU6VGllclplcm9fMC4zMi40X3g2NC1zZXR1cC5leGUKYW5iTTRTUTJxaWlUemw1NlNpZjFXR2FSWXczaE1YWmx2ZmRMMk5hQzJ6SjJUY01BM0lOTlF6MkxCYzVNc1dYUlAvdUxYTlNYQ2I4RGdsdHhmUVU5Q3c9PQo=",
+      "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.4/TierZero_0.32.4_x64-setup.exe"
     }
   },
   "android": {
-    "versionCode": 3203,
-    "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.3/TierZero_0.32.3.apk"
+    "versionCode": 3204,
+    "url": "https://raw.githubusercontent.com/AlexDK3/tierzero-releases/main/files/0.32.4/TierZero_0.32.4.apk"
   }
 }
